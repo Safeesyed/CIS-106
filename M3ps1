@@ -1,0 +1,17 @@
+# M3P1 - Stock Investment
+# Computes the amount invested: number of shares times cost per share.
+
+# ----- Input -----
+ticker = input("Enter the stock ticker symbol (ex. MSFT): ")
+shares = int(input("Enter the number of shares: "))
+cost_per_share = float(input("Enter the cost per share: "))
+
+# ----- Process -----
+amount_invested = shares * cost_per_share
+
+# ----- Output -----
+print()
+print(f"{'Ticker symbol:':<20}{ticker.upper():>15}")
+print(f"{'Number of shares:':<20}{shares:>15,}")
+print(f"{'Cost per share:':<20}{cost_per_share:>15,.2f}")
+print(f"{'Amount invested:':<20}{amount_invested:>15,.2f}")
